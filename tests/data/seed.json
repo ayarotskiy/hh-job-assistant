@@ -1,0 +1,49 @@
+{
+  "applications": [
+    {
+      "hh_id": "100",
+      "company": "Альфа <b>",
+      "title": "Lead",
+      "accredited": 1,
+      "status": "sent",
+      "applied_at": "2026-11-28",
+      "letter": "Здравствуйте!",
+      "answers": [
+        [
+          "Зарплата",
+          "от 300"
+        ]
+      ],
+      "notes": ""
+    },
+    {
+      "hh_id": "200",
+      "company": "Бета",
+      "title": "Dev",
+      "accredited": null,
+      "status": "rejected",
+      "applied_at": "2026-11-29",
+      "letter": "",
+      "answers": [],
+      "notes": ""
+    },
+    {
+      "hh_id": "300",
+      "company": "Гамма",
+      "title": "AI",
+      "accredited": 0,
+      "status": "skipped",
+      "applied_at": null,
+      "letter": "",
+      "answers": [],
+      "notes": "стек"
+    }
+  ],
+  "facts": [
+    [
+      "Стек",
+      "PHP, Java"
+    ]
+  ],
+  "criteria": "удалённо"
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.db
+*.db-wal
+*.db-shm
+seed*.json
+!docs/seed.example.json
+!tests/data/seed.json
+snapshots/
+drafter.env
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/

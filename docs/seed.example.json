@@ -1,0 +1,55 @@
+{
+  "applications": [
+    {
+      "hh_id": "100000001",
+      "company": "Пример-Софт",
+      "title": "Backend-разработчик (Python)",
+      "salary": "от 300 000 ₽",
+      "accredited": 1,
+      "status": "sent",
+      "applied_at": "2026-11-28",
+      "letter": "Здравствуйте! Откликаюсь на вакансию...",
+      "answers": [["Ожидания по зарплате", "от 300 000 ₽ на руки"]],
+      "notes": ""
+    },
+    {
+      "hh_id": "100000002",
+      "company": "Образец Лаб",
+      "title": "Разработчик LLM-агентов",
+      "accredited": null,
+      "status": "rejected",
+      "applied_at": "2026-11-20",
+      "status_at": "2026-11-27",
+      "letter": "",
+      "answers": [],
+      "notes": "отказ после тестового"
+    },
+    {
+      "hh_id": "100000003",
+      "company": "Тест-Системс",
+      "title": "Lead Developer",
+      "accredited": 0,
+      "status": "skipped",
+      "applied_at": null,
+      "status_at": "2026-11-30",
+      "notes": "не подходит стек"
+    }
+  ],
+  "facts": [
+    ["Стек", "Python, PostgreSQL, Docker"],
+    ["Город", "Новосибирск"]
+  ],
+  "criteria": "Удалённая работа, продуктовая разработка.",
+  "criteria_rules": {
+    "min_salary": 300000,
+    "stop_words": ["Android", "1С"],
+    "plus_words": ["LLM", "агентн*"],
+    "stack": ["Python", "PostgreSQL"],
+    "roles": ["разработчик", "developer"],
+    "title_stop": ["QA", "DevOps"],
+    "cities": ["Новосибирск"]
+  },
+  "search_urls": [
+    "https://hh.ru/search/vacancy?text=python+llm&order_by=publication_time&items_on_page=20"
+  ]
+}

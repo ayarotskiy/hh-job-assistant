@@ -1,0 +1,7 @@
+[Unit]
+Description=job-search: исполнитель черновиков писем
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 @REPO@/drafter/drafter.py
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin

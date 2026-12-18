@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "job-search: снимки hh.ru",
+  "version": "0.1.1",
+  "description": "По заданиям сервиса job-search снимает страницы поиска и вакансий hh.ru из личного Chrome и отдаёт сырой HTML серверу.",
+  "permissions": ["alarms", "storage"],
+  "host_permissions": ["https://hh.ru/*", "https://*.hh.ru/*", "https://jobs.example.com/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_popup": "popup.html", "default_title": "job-search"}
+}

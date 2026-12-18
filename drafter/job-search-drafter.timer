@@ -1,0 +1,10 @@
+[Unit]
+Description=job-search: опрос очереди черновиков
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=90s
+Persistent=false
+
+[Install]
+WantedBy=timers.target

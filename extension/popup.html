@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><style>
+body { width: 320px; font: 13px system-ui, sans-serif; margin: 10px; }
+label { display: block; margin: 6px 0; } input { width: 100%; box-sizing: border-box; }
+button { margin-right: 6px; } .err { color: #b91c1c; } #last { margin-top: 8px; color: #555; }
+</style></head><body>
+<label>Адрес сервиса <input id="url" placeholder="https://jobs.example.com"></label>
+<label>Имя токена <input id="user" placeholder="js-ext"></label>
+<label>Токен <input id="token" type="password"></label>
+<button id="save">Сохранить</button><button id="run">Снять сейчас</button>
+<div id="last"></div>
+<script src="popup.js"></script>
+</body></html>

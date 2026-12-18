@@ -1,0 +1,19 @@
+[Unit]
+Description=job-search: воронка откликов на hh.ru (сервис портала jobs)
+After=network.target
+
+[Service]
+User=jobs
+WorkingDirectory=/opt/job-search
+Environment=JOBS_DB=/var/lib/job-search/jobs.db
+Environment=JOBS_HOST=127.0.0.1
+Environment=JOBS_PORT=8793
+Environment=PORTAL_URL=https://portal.example.com
+StateDirectory=job-search
+StateDirectoryMode=0700
+ExecStart=/usr/bin/python3 server/jobs.py serve
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
